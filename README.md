@@ -1,0 +1,4 @@
+Automated signing into Easy Ticket Booking from the home page:
+1. Opens the site & navigates to login: Loads BASE_URL, checks that the page title contains "Easy Ticket Booking", clicks the Sign in link, and verifies the URL moves to /login.
+2. Fills & submits the form: Locates the form containing "Keep me signed in", enters the email (ETB_USER or fallback) and #password (ETB_PASSWORD or fallback), checks Keep me signed in, confirms it is checked, and clicks Sign in.
+3. Verifies login & captures state: Confirms the URL is no longer /login, waits for network activity to settle (networkidle), logs the resulting URL and page title to the console, saves a full-page screenshot (after-login.png), and pauses execution (page.pause()) to open the Playwright Inspector.
