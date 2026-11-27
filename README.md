@@ -1,15 +1,6 @@
 <div align="center">
   <h1>Easy Ticket Booking</h1>
   <p>Playwright end-to-end automation suite for authentication and counter ticket booking workflows.</p>
-  <p>
-    <a href="https://playwright.dev/">
-      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
-    </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-    </a>
-    <img src="https://img.shields.io/badge/Suite-Active-brightgreen?style=for-the-badge" alt="Suite Status" />
-  </p>
 </div>
 
 <hr />
